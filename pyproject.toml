@@ -11,7 +11,7 @@ dependencies = [
     "django-dotenv~=1.4.0",
     "django-markdown-deux~=1.0.0",
     "django-pagedown~=2.2.0",
-    "django~=5.2.19",
+    "django~=5.2.20",
     "httpx2~=2.13.0",
     "lxml~=6.1.3",
     "pillow~=13.0.0",  # dependency of `django-pagedown`
@@ -40,5 +40,6 @@ constraint-dependencies = [
     "certifi>=2026.10.19",
     "sqlparse>=0.6.1",
     "urllib3>=2.8.0",
+    "django>=5.2.20",
 ]
 build-constraint-dependencies = ["setuptools>=84.2.1"]
