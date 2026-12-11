@@ -30,7 +30,7 @@ jobs:
           enable-cache: true
 
       - name: Install dependencies
-        run: uv sync --group ci_tests
+        run: uv sync --locked --group ci_tests
 
       - name: Run tests
         run: uv run ./run_tests.py
